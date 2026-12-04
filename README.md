@@ -1,10 +1,7 @@
-- 👋 Hi, I’m @farhanakhtar
-- 👀 I’m interested in ...
-- 🌱 I’m currently learning ...
-- 💞️ I’m looking to collaborate on ...
-- 📫 How to reach me ...
+### Hi there, I'm Farhan Akhtar 👋
 
-<!---
-farhank01dz/farhank01dz is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+🎓 **B.Tech CSE Graduate (LPU)** | Aspiring **Data Analyst** passionate about turning raw datasets into clear, actionable business insights.
+
+- 📊 **Tech Stack:** SQL (MySQL), Python (Pandas, NumPy, Matplotlib, Seaborn), Power BI, Tableau, Excel, Git & GitHub
+- 🔍 **Focus Areas:** Data Cleaning, Exploratory Data Analysis (EDA), KPI Dashboarding & Business Intelligence
+- 📫 **Reach Me:** [LinkedIn](https://www.linkedin.com/in/farhan-akhtar-403849252) | 📧 mr.farhank08@gmail.com
